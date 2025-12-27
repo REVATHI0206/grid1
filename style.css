@@ -1,0 +1,44 @@
+
+
+ .grid {
+    display: grid;
+    grid-gap: 10px;
+     height: 600px;
+
+    grid-template-areas:
+        'one one one'
+        'two two three'
+        'four five three'
+        'six six six';
+}
+
+.box {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+
+.b1 { grid-area: one; 
+     background:red; 
+}
+
+.b2 { grid-area: two; 
+     background:orange
+ }
+.b3 { grid-area: three;
+    background:yellow 
+}
+.b4 { grid-area: four;
+     background:rgb(54, 217, 239) 
+}
+.b5 { grid-area: five;
+     background:blueviolet
+}
+.b6 { grid-area: six; 
+     background:rgb(8, 239, 16) 
+}
